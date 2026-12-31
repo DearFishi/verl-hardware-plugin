@@ -29,6 +29,7 @@ BACKEND_MODULES = (
     "verl_hardware_plugin.accelerators.neuron",
     "verl_hardware_plugin.accelerators.supa",
     "verl_hardware_plugin.accelerators.rocm",
+    "verl_hardware_plugin.accelerators.kunlun",
 )
 
 
